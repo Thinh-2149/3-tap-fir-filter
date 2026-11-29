@@ -1,6 +1,6 @@
-# 3-Tap Moving-Average FIR in SystemVerilog
+# 3-Tap Moving-Average FIR Filter
 
-[Open the interactive lab](https://thinh-2149.github.io/systemverilog-3-tap-fir/)
+[Open the interactive lab](https://thinh-2149.github.io/3-tap-fir-filter/)
 
 Each enabled rising edge accepts an unsigned byte. The registered output is floor((current + previous + second previous)/3). Reset supplies zero history. Disabled cycles hold the output and history.
 
@@ -44,4 +44,4 @@ yosys -p 'read_verilog -sv rtl.sv; synth -top circuit; check -assert; stat'
 node build.cjs
 ```
 
-Open `dist/index.html` to see the lab with recorded samples. For the standalone model, open `lab.html` directly. The `verification` artifact includes `trace.vcd`, `trace.tsv`, `vectors.hex`, and `synthesis.txt`. [View the verification run](https://github.com/Thinh-2149/systemverilog-3-tap-fir/actions/runs/46258925913).
+Open `dist/index.html` to see the lab with recorded samples. For the standalone model, open `lab.html` directly. The `verification` artifact includes `trace.vcd`, `trace.tsv`, `vectors.hex`, and `synthesis.txt`. [View the verification run](https://github.com/Thinh-2149/3-tap-fir-filter/actions/runs/46258925913).
